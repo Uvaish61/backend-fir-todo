@@ -1,4 +1,8 @@
-# Task Manager Backend (Auth + Full Task CRUD)
+#  Task Manager Backend API
+
+A production-ready backend API for a Task Manager application with authentication and full CRUD functionality.
+
+Built using Node.js, Express, and TypeScript with JWT-based authentication and Docker support.
 
 This project includes a working backend API with:
 - Signup and login
